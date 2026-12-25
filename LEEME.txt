@@ -1,0 +1,19 @@
+WORLD
+App para escribir, firmar, escanear, convertir documentos y archivar facturas.
+No necesita Claude, cuenta ni suscripción. Los datos se guardan en el móvil.
+
+PONERLA EN INTERNET
+Vale cualquier alojamiento de páginas con https. Hay que subir todo el contenido
+de esta carpeta, con sus subcarpetas (fuentes, iconos y lib).
+Con GitHub Pages: crea un repositorio público, sube los archivos y, en
+Settings > Pages, elige "Deploy from a branch", main y / (root).
+
+INSTALARLA EN EL MÓVIL
+Abre la dirección en Chrome y pulsa "Instalar en este móvil", o en el menú de
+Chrome, "Añadir a pantalla de inicio" > "Instalar".
+La primera vez déjala abierta con wifi hasta que avise de que ya funciona sin
+conexión (descarga unos 21 MB).
+
+NO PERDER TUS DATOS
+Haz copias desde Inicio > Copia de seguridad y guárdalas fuera del móvil.
+Si borras los datos de Chrome, se borran también los de World.
